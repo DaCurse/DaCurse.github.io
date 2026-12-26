@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dacurse.github.io/sitemap.xml
+Sitemap: https://dacurse.github.io/gtnh-recipe-browser/sitemap.xml
